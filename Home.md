@@ -6,3 +6,5 @@ cf login ID/PW : krdemo.user2@gmail.com / Workplace2021
 
 @@@ API endpoint: https://api.cf.ap12.hana.ondemand.com
 
+@@@CAP manual : https://cap.cloud.sap/docs/
+
